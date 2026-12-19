@@ -273,6 +273,9 @@ async function showResult(feature) {
             } else if (response.status === 413) {
                 chrome.runtime.sendMessage({ source: 'stream', status: 'error' });
                 showToast(RESULT.ERROR, MESSAGES.TOO_LARGE);
+            } else if (response.status === 429) {
+                chrome.runtime.sendMessage({ source: 'stream', status: 'error' });
+                showToast(RESULT.ERROR, MESSAGES.RATE_LIMIT);
             } else if (!response.ok) {
                 chrome.runtime.sendMessage({ source: 'stream', status: 'error' });
                 showToast(RESULT.ERROR, MESSAGES.FAILED);

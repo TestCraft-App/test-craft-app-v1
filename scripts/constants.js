@@ -42,6 +42,7 @@ const MESSAGES = {
     CHECKING_ACCESSIBILITY: 'Checking Accessibility<span class="ellipsis">...</span>',
     COPIED: 'Copied to Clipboard!',
     FAILED: 'Something happened, please try again :(',
+    RATE_LIMIT: 'Rate limit or quota reached. Check your API usage or try again later.',
     GENERATING_TEST_IDEAS: 'Generating Test Ideas<span class="ellipsis">...</span>',
     GENERATING_TESTS: 'Generating Tests<span class="ellipsis">...</span>',
     SUCCESS: 'Success!',
